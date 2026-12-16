@@ -1,0 +1,58 @@
+@layer reset {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body, h1, h2, h3, h4, p,
+  figure, blockquote, dl, dd {
+    margin-block: unset;
+  }
+
+  ul[role="list"],
+  ol[role="list"] {
+    list-style: none;
+  }
+
+  body {
+    min-block-size: 100dvh;
+    margin: unset;
+  }
+
+  h1, h2,
+  h3, h4 {
+    text-wrap: balance;
+  }
+
+  a:not([class]) {
+    text-decoration-skip-ink: auto;
+    color: currentColor;
+  }
+
+  img,
+  picture {
+    max-inline-size: 100%;
+    display: block;
+    block-size: auto;
+  }
+
+  input, button,
+  textarea, select {
+    font-family: inherit;
+    font-size: inherit;
+  }
+
+  textarea:not([rows]) {
+    min-block-size: 10em;
+  }
+
+  :target {
+    scroll-margin-block: 5ex;
+  }
+}

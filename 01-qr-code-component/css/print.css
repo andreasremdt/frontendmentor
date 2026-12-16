@@ -1,0 +1,9 @@
+@layer base {
+  body {
+    background-color: revert;
+  }
+
+  main {
+    box-shadow: revert;
+  }
+}

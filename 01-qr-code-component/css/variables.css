@@ -1,0 +1,19 @@
+@layer reset, base;
+
+@layer base {
+  :root {
+    --color-white: oklch(1 0 0);
+    --color-black: oklch(0 0 0);
+    --color-slate-300: oklch(0.9083 0.0224 251.64);
+    --color-slate-500: oklch(0.5643 0.0385 258.37);
+    --color-slate-900: oklch(0.3161 0.0612 260.77);
+
+    --font-family: Outfit, sans-serif;
+    --font-size-base: 0.9375rem;
+    --font-size-heading: 1.375rem;
+
+    --spacing-500: 40px;
+    --spacing-300: 24px;
+    --spacing-200: 16px;
+  }
+}

@@ -1,0 +1,50 @@
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  body {
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    background-color: var(--color-slate-300);
+    color: var(--color-slate-500);
+    display: grid;
+    place-items: center;
+    line-height: 1.4;
+    letter-spacing: 0.01333em;
+    padding-inline: var(--spacing-200);
+  }
+
+  main {
+    background-color: var(--color-white);
+    max-inline-size: 20rem;
+    border-radius: 20px;
+    padding: var(--spacing-200) var(--spacing-200) var(--spacing-500) var(--spacing-200);
+    text-align: center;
+    box-shadow: 0 25px 25px oklch(from var(--color-black) l c h / 4.77%);
+  }
+
+  img {
+    border-radius: 10px;
+    margin-block-end: var(--spacing-300);
+  }
+
+  h1 {
+    font-size: var(--font-size-heading);
+    color: var(--color-slate-900);
+    letter-spacing: normal;
+    line-height: 1.2;
+    margin-block-end: var(--spacing-200);
+  }
+
+  ::selection {
+    color: var(--color-white);
+    background-color: var(--color-slate-900);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-slate-900);
+    outline-offset: 3px;
+    border-radius: 10px;
+  }
+}
