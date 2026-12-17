@@ -1,0 +1,9 @@
+@layer base {
+  body {
+    background-color: revert;
+  }
+
+  article {
+    box-shadow: revert;
+  }
+}

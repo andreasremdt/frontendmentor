@@ -1,0 +1,22 @@
+@layer reset, base;
+
+@layer base {
+  :root {
+    --color-white: oklch(1 0 0);
+    --color-black: oklch(0 0 0);
+    --color-primary: oklch(0.8646 0.1495 93.37);
+    --color-gray-500: oklch(0.5281 0 0);
+    --color-gray-950: oklch(0.1815 0 0);
+
+    --font-family: Figtree, sans-serif;
+
+    --font-size-base: clamp(0.875rem, 0.6875rem + 0.8333vw, 1rem);
+    --font-size-sm: clamp(0.75rem, 0.5625rem + 0.8333vw, 0.875rem);
+    --font-size-heading: clamp(1.25rem, 0.875rem + 1.6667vw, 1.5rem);
+
+    --spacing-50: calc(var(--spacing-100) / 2);
+    --spacing-100: 0.5rem;
+    --spacing-150: calc(var(--spacing-100) * 1.5);
+    --spacing-300: calc(var(--spacing-100) * 3);
+  }
+}
